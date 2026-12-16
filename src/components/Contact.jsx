@@ -14,7 +14,7 @@ function Contact() {
 
           <p>Have a project or an idea? Let's create something together.</p>
 
-          <a href="mailto:your@email.com" className="black-button">
+          <a href="harchaoui959@email.com" className="black-button">
             GET IN TOUCH <span>→</span>
           </a>
         </div>
@@ -22,7 +22,7 @@ function Contact() {
         <div className="contact-info">
           <div>
             <small>EMAIL</small>
-            <p>your@email.com</p>
+            <p>harchaoui959@email.com</p>
           </div>
 
           <div>
